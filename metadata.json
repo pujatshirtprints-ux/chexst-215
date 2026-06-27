@@ -1,0 +1,6 @@
+{
+  "name": "Flipkart Seller Assistant",
+  "description": "Expert Human-in-the-Loop Chrome Extension & Backend Suite for Non-FBA Flipkart Sellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
